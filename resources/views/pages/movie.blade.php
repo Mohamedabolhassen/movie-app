@@ -178,6 +178,8 @@
       <!-- Add Review Form (Authenticated) -->
       <div class="rounded-xl border border-white/10 bg-[#151e29] p-5 shadow-md sm:p-6">
         <h3 class="font-bold text-lg mb-3">Add Your Review</h3>
+
+
         <form action="#" method="POST" class="space-y-4">
           <fieldset class="fieldset">
             <legend class="fieldset-legend">Rating (0 - 10) *</legend>
@@ -189,6 +191,8 @@
           </fieldset>
           <button type="submit" class="btn btn-sm border-0 bg-orange-500 text-slate-950 hover:bg-orange-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300">Post Review</button>
         </form>
+
+        
       </div>
 
       <!-- Reviews List -->
