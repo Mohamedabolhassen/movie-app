@@ -8,6 +8,6 @@ class Review extends Model
 {
           public function movie()
     {
-       return $this->belongsToMany(Movie::class) ;
+       return $this->belongsTo(Movie::class) ;
     }
 }
