@@ -10,4 +10,10 @@ class Movie extends Model
     {
         return $this->belongsToMany(Actor::class);
     }
+
+
+    public function review()
+    {
+       return $this->belongsToMany(Review::class) ;
+    }
 }
