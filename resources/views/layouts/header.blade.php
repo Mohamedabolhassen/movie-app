@@ -49,7 +49,7 @@
 <li><a href="{{ url('/my-reviews') }}">My Reviews</a></li>
 <div class="divider my-1"></div>
 <li>
-<form action="{{ route('logout') }}" method="POST" class="p-0">
+<form action="{{ url('/logout') }}" method="POST" class="p-0">
 @csrf
 <button type="submit" class="w-full flex items-center gap-2 px-3 py-1.5 text-error hover:bg-error/10 rounded-btn">
 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">

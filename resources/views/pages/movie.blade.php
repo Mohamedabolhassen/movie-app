@@ -180,7 +180,8 @@
         <h3 class="font-bold text-lg mb-3">Add Your Review</h3>
 
 
-        <form action="#" method="POST" class="space-y-4">
+        <form action="{{route('review.movie',$movie)}}" method="POST" class="space-y-4">
+          @csrf 
           <fieldset class="fieldset">
             <legend class="fieldset-legend">Rating (0 - 10) *</legend>
             <input type="number" name="number" min="0" max="10" required class="input w-full" placeholder="e.g. 9" />
