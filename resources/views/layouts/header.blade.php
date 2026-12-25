@@ -26,7 +26,7 @@
     <ul class="menu menu-horizontal px-1 gap-4">
       <li><a href="{{ url('/') }}" class="text-primary font-semibold border-b-2 border-primary rounded-none">Movies</a></li>
       <li><a href="{{ url('/actors') }}" class="font-medium hover:text-primary transition">Actors</a></li>
-      <li><a href="{{ url('/my-reviews') }}" class="font-medium hover:text-primary transition">My Reviews</a></li>
+      <li><a href="{{ url('/myReviews') }}" class="font-medium hover:text-primary transition">My Reviews</a></li>
     </ul>
   </div>
 
@@ -46,7 +46,7 @@
 </li>
 <li><a href="{{ url('/') }}">Browse Movies</a></li>
 <li><a href="{{ url('/actors') }}">Browse Actors</a></li>
-<li><a href="{{ url('/my-reviews') }}">My Reviews</a></li>
+<li><a href="{{ route('/myReviews') }}">My Reviews</a></li>
 <div class="divider my-1"></div>
 <li>
 <form action="{{ url('/logout') }}" method="POST" class="p-0">

@@ -9,7 +9,7 @@ class MovieController extends Controller
 {
     public function show(Movie $movie)
     {
-        $movie->load('actors');
+        $movie->load('actors','reviews.user');
         return view('pages.movie',['movie'=>$movie]) ;
     }
 

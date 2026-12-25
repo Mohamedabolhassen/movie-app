@@ -20,9 +20,7 @@ Route::get('/actors', function () {
 
 
 
-Route::get('/my-reviews', function () {
-    return view('pages.my-reviews');
-})->name('my-reviews');
+
 
 
 
@@ -44,4 +42,7 @@ Route::get('/movies/{movie}', [MovieController::class, 'show'])->name('movies.sh
 Route::post('/movies', [MovieController::class, 'store'])->middleware('auth')->name('movies.store');
 
 
-//   Reviews 
+
+Route::get('/myReviews', [ReviewController::class, 'index'])->middleware('auth')->name('/myReviews');
+
+
