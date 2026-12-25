@@ -184,11 +184,11 @@
           @csrf 
           <fieldset class="fieldset">
             <legend class="fieldset-legend">Rating (0 - 10) *</legend>
-            <input type="number" name="number" min="0" max="10" required class="input w-full" placeholder="e.g. 9" />
+            <input type="rate" name="rate" min="0" max="10" required class="input w-full" placeholder="e.g. 9" />
           </fieldset>
           <fieldset class="fieldset">
             <legend class="fieldset-legend">Comment (optional)</legend>
-            <textarea name="comment" rows="3" class="textarea w-full" placeholder="What did you think of the film?"></textarea>
+            <textarea name="body" rows="3" class="textarea w-full" placeholder="What did you think of the film?"></textarea>
           </fieldset>
           <button type="submit" class="btn btn-sm border-0 bg-orange-500 text-slate-950 hover:bg-orange-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300">Post Review</button>
         </form>

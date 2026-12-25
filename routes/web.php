@@ -38,17 +38,10 @@ Route::post('/register', [AuthController::class, 'register'])->name('register.st
 
 
 Route::post('/review/{movie}', [ReviewController::class, 'store'])->middleware('auth')->name('review.movie');
-
 Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth')->name('logout');
-
-
-
 Route::get('/actors/{actor}', [ActorController::class, 'show'])->name('actors.show');
-
-
 Route::get('/movies/{movie}', [MovieController::class, 'show'])->name('movies.show');
-
 Route::post('/movies', [MovieController::class, 'store'])->middleware('auth')->name('movies.store');
 
 
-// Route::get('/')
+//   Reviews 

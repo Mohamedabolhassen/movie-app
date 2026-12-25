@@ -107,7 +107,7 @@
   <div class="modal" role="dialog">
     <div class="modal-box max-w-2xl border border-white/10 bg-[#151e29] text-white shadow-2xl">
       <h3 class="font-bold text-2xl mb-4">Add New Movie</h3>
-      <form action="{{url('movies/add')}}" method="POST" enctype="multipart/form-data" class="space-y-4">
+      <form action="{{route('movies.store')}}" method="POST" enctype="multipart/form-data" class="space-y-4">
         @csrf
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <fieldset class="fieldset">

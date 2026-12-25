@@ -3,61 +3,50 @@
 namespace App\Http\Controllers;
 
 use App\Models\Review;
+use App\Models\Movie;
 use Illuminate\Http\Request;
 
 class ReviewController extends Controller
 {
-    /**
-     * Display a listing of the resource.
-     */
     public function index()
     {
         //
     }
 
-    /**
-     * Show the form for creating a new resource.
-     */
     public function create()
     {
         //
     }
 
-    /**
-     * Store a newly created resource in storage.
-     */
-    public function store(Request $request)
+    public function store(Request $request, Movie $movie)
     {
-        //
+        $validated = $request->validate([
+            'rate' => ['required', 'integer', 'between:1,5'],
+            'body' => ['nullable', 'string', 'min:5', 'max:2000'],
+        ]);
+
+        $review = $movie->reviews()->make($validated);
+        $review->user_id = auth()->id();
+        $review->save();
+
+        return back()->with('success', 'Review posted.');
     }
 
-    /**
-     * Display the specified resource.
-     */
     public function show(Review $review)
     {
         //
     }
 
-    /**
-     * Show the form for editing the specified resource.
-     */
     public function edit(Review $review)
     {
         //
     }
 
-    /**
-     * Update the specified resource in storage.
-     */
     public function update(Request $request, Review $review)
     {
         //
     }
 
-    /**
-     * Remove the specified resource from storage.
-     */
     public function destroy(Review $review)
     {
         //
